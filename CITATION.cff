@@ -1,12 +1,16 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
+title: 'Kinetic theory and transport phenomena, 2nd edition, Oxford University Press'
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
 authors:
-  - family-names: Druskat
-    given-names: Stephan
-    orcid: https://orcid.org/1234-5678-9101-1121
-title: "My Research Software"
-version: 2.0.4
-identifiers:
-  - type: doi
-    value: 10.5281/zenodo.1234
-date-released: 2021-08-11
+  - given-names: Rodrigo
+    family-names: Soto
+    email: rsoto@uchile.cl
+    affiliation: Universidad de Chile
+    orcid: 'https://orcid.org/0000-0003-1315-5872'
+abstract: Codes used in the book
